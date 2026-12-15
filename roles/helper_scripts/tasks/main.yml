@@ -40,6 +40,14 @@
     group: lab
     mode: "0544"
 
+- name: Add deployer_directory script
+  ansible.builtin.copy:
+    src: deployer_directory.sh
+    dest: /home/lab/scripts/deployer_directory.sh
+    owner: lab
+    group: lab
+    mode: "0544"
+
 - name: Add check_history script
   ansible.builtin.copy:
     src: check_history.sh
