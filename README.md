@@ -37,7 +37,7 @@ qemu-system-aarch64 \
 -cpu host \
 -m 4096 \
 -smp 4 \
--bios /nix/store/lzm84ri4kbyx8gqxwk5sd21mqc5all73-qemu-11.1.1/share/qemu/edk2-aarch64-code.fd \
+-bios /nix/store/n4phfy82vn7d3czc7yh65wd84g5acsmr-qemu-11.1.2/share/qemu/edk2-aarch64-code.fd \
 -drive if=virtio,file=disk.img,format=qcow2 \
 -cdrom ubuntu-26.04.1-live-server-arm64.iso \
 -serial mon:stdio \

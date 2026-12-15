@@ -126,3 +126,17 @@
       import urllib.parse
 
       print(urllib.parse.unquote(sys.stdin.read().strip()))
+
+# =====================START Elm setup ======================
+- name: Install Elm development tools
+  become: true
+  community.general.npm:
+    name: "{{ item }}"
+    global: true
+    state: present
+  loop:
+    - elm
+    - elm-review
+    - elm-test
+    - elm-format
+# =====================END Elm setup ======================

@@ -42,7 +42,7 @@
 
 - name: Grant all privileges on database to user
   community.postgresql.postgresql_privs:
-    database: "{{ pg_database }}"
+    login_db: "{{ pg_database }}"
     roles: "{{ pg_user }}"
     privs: ALL
     type: database
